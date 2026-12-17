@@ -37,7 +37,7 @@
     "@tauri-apps/cli": "^2",
     "@types/node": "^22",
     "eslint": "^10",
-    "eslint-plugin-boundaries": "^7.4.1",
+    "eslint-plugin-boundaries": "^7.4.5",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.72.1",
     "vitest": "^5.1.0"

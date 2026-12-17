@@ -481,30 +481,30 @@
     "@babel/helper-string-parser" "^7.29.14"
     "@babel/helper-validator-identifier" "^7.29.7"
 
-"@boundaries/config@1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@boundaries/config/-/config-1.0.0.tgz#1d52c09f1c2c546c370ee87e72286e61812aa424"
-  integrity sha512-DzXyKWBe3z8ea7SSMVGy7EOFYelcOgL1UBXpwiEyFrsY+oG8qxpADGdw1Q6R5BdD6S+3kXjtcndbAMFwlcC5WA==
+"@boundaries/config@1.0.3":
+  version "1.0.3"
+  resolved "https://registry.yarnpkg.com/@boundaries/config/-/config-1.0.3.tgz#1741cea99d682a11012ba3c57fa1c586065c902b"
+  integrity sha512-T514t40kNQljLFGu++iBT99H9f12UYi/GtHT2JGgL6+PWrAeX5OM9wDFQAuBhOInLQYWCPBLLBexhXLKpLA0pw==
   dependencies:
-    "@boundaries/elements" "3.3.1"
+    "@boundaries/elements" "3.3.4"
     ajv "6.15.0"
 
-"@boundaries/elements@3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@boundaries/elements/-/elements-3.3.1.tgz#c779ee6392cef00f2da53fc08ccea62496131c1c"
-  integrity sha512-q0qVarcxxJv+J/ieJMjFie1N72kfOXQoHbKQentPDRSZkW9HwntOr6fj7u+g9q+IzSk3RXL+yp4CFRGDfPzDQg==
+"@boundaries/elements@3.3.4":
+  version "3.3.4"
+  resolved "https://registry.yarnpkg.com/@boundaries/elements/-/elements-3.3.4.tgz#4acd547cee4234a8d39f7a8e09692920569f7bf1"
+  integrity sha512-60eG2+BU+S6nFlNR0T4nRQn8BWdHLCB6STRa15eEWgKpNPTWrtrY5xekU9CY7DfnTmKOL901MR2ZHUsOjSCmbg==
   dependencies:
     handlebars "4.7.10"
-    is-core-module "2.17.0"
+    is-core-module "2.18.0"
     picomatch "4.0.7"
 
-"@boundaries/policies@1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@boundaries/policies/-/policies-1.0.0.tgz#02445205705e4b4ae1c90ccf107ac4d827f63ee7"
-  integrity sha512-F3ydzYxBX5bBwyZjUjH1c40FRY9Uw3by8pnJBKVdCHwBlJRY0He2msLLssezWaTcLEdlIcdz4iDx03I7rpXPcw==
+"@boundaries/policies@1.1.0":
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/@boundaries/policies/-/policies-1.1.0.tgz#0dd2bddd1812b979bbbd17621e993cc773620fe4"
+  integrity sha512-7Pef8ePwieXjrgTwByM5zTyevB16XVbC/ioA59D19Fp6FFBN/vusDeFq20aTsf36KGjItiIsfqW7EuWMfyutsg==
   dependencies:
-    "@boundaries/config" "1.0.0"
-    "@boundaries/elements" "3.3.1"
+    "@boundaries/config" "1.0.3"
+    "@boundaries/elements" "3.3.4"
     handlebars "4.7.10"
 
 "@cacheable/memory@^2.2.0":
@@ -2647,14 +2647,14 @@ eslint-module-utils@2.14.0:
   dependencies:
     debug "^3.2.7"
 
-eslint-plugin-boundaries@^7.4.1:
-  version "7.4.1"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-boundaries/-/eslint-plugin-boundaries-7.4.1.tgz#e7ae53f758e77419e746e1802de23112a3ce6ca8"
-  integrity sha512-skEsajABUNrZSKy30MNiVJVh52dym1vZ08Xb8MI/B2DanocVS+ajpkuGLXln+wJft8k+03YVm5Uycp7hxc7xVQ==
+eslint-plugin-boundaries@^7.4.5:
+  version "7.4.5"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-boundaries/-/eslint-plugin-boundaries-7.4.5.tgz#d3011609670c730cae0e74fc73570d63c38b6cad"
+  integrity sha512-YcDg+QJnasniSCrpZA3QZsqI74ZJXsN9XfxwkeBot48QJ7AegnsVV8yTN5TESrUnrDUyEpSu9D8XjU16FNAmWw==
   dependencies:
-    "@boundaries/config" "1.0.0"
-    "@boundaries/elements" "3.3.1"
-    "@boundaries/policies" "1.0.0"
+    "@boundaries/config" "1.0.3"
+    "@boundaries/elements" "3.3.4"
+    "@boundaries/policies" "1.1.0"
     chalk "4.1.2"
     eslint-import-resolver-node "0.3.9"
     eslint-module-utils "2.14.0"
@@ -3146,14 +3146,7 @@ ipaddr.js@1.9.1:
   resolved "https://registry.yarnpkg.com/ipaddr.js/-/ipaddr.js-1.9.1.tgz#bff38543eeb8984825079ff3a2a8e6cbd46781b3"
   integrity sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g==
 
-is-core-module@2.17.0:
-  version "2.17.0"
-  resolved "https://registry.yarnpkg.com/is-core-module/-/is-core-module-2.17.0.tgz#75c1c76236c9f7e38ddbfff292e127dc13b21027"
-  integrity sha512-J/vG0zBCbIKOQFfufSwyXdMrsohyJIUNkrnmo6WZGzoM7tr/lsbfW5b2BvisL6zsyMzK9UxV9L6c7AoFbyXHOA==
-  dependencies:
-    hasown "^2.0.4"
-
-is-core-module@^2.13.0, is-core-module@^2.18.0:
+is-core-module@2.18.0, is-core-module@^2.13.0, is-core-module@^2.18.0:
   version "2.18.0"
   resolved "https://registry.yarnpkg.com/is-core-module/-/is-core-module-2.18.0.tgz#8a988af8d3729fb6bbcaf025bf820cfe46b95f4c"
   integrity sha512-qyax9fgaKOEC4qK8WZn7Q4IcoZC9RC1O1fFxRcRTq/oMMkWT/uXpqpXa12kzWR409zAt1drYN9N9BO26UmBCmw==
